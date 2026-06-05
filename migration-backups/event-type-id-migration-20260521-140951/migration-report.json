@@ -1,0 +1,22 @@
+{
+  "runId": "20260521-140951",
+  "createdAt": "2026-05-21T18:09:51.924Z",
+  "dataDir": "C:\\Users\\dustin.thomason\\OneDrive\\Countdowns",
+  "backupDir": "C:\\Users\\dustin.thomason\\OneDrive\\Countdowns\\migration-backups\\event-type-id-migration-20260521-140951",
+  "source": {
+    "eventTypesPath": "C:\\Users\\dustin.thomason\\OneDrive\\Countdowns\\event-types.json",
+    "eventsPath": "C:\\Users\\dustin.thomason\\OneDrive\\Countdowns\\events.json"
+  },
+  "summary": {
+    "originalTypeCount": 17,
+    "migratedTypeCount": 17,
+    "originalEventCount": 114,
+    "migratedEventCount": 114,
+    "duplicateTypeNamesCount": 0,
+    "mismatchCount": 0,
+    "validationErrorCount": 0
+  },
+  "duplicateTypeNames": [],
+  "mismatches": [],
+  "validationErrors": []
+}

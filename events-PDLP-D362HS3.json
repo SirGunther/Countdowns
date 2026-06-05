@@ -1,0 +1,1155 @@
+[
+  {
+    "id": "DH7_YXHIo4GTvr9AbNmi9",
+    "name": "Dustin Thomason",
+    "date": "2026-12-05",
+    "type": "K6JuT2LCCX1vaRaNGTJWf",
+    "cadence": "yearly"
+  },
+  {
+    "id": "t7jhHvyItcRLyu7m0NC2H",
+    "name": "Aiden Thomason",
+    "date": "2027-01-16",
+    "type": "K6JuT2LCCX1vaRaNGTJWf",
+    "cadence": "yearly"
+  },
+  {
+    "id": "-sOqnD8W9BgOCwkhjd9FK",
+    "name": "Anniversary",
+    "date": "2026-10-07",
+    "type": "c8ZbUCTcxjuk7M_mU6lUk",
+    "cadence": "yearly"
+  },
+  {
+    "id": "m_z4FqHPXzlLNcTVQSyz1",
+    "name": "PD Picnic",
+    "date": "2026-10-03",
+    "type": "MNGCnjZnj83j8I9TT94cC",
+    "archived": false,
+    "cadence": null
+  },
+  {
+    "id": "060hfFZpjVsZRArJ30qqQ",
+    "name": "Nikkitasha Thomason",
+    "date": "2026-11-13",
+    "type": "K6JuT2LCCX1vaRaNGTJWf",
+    "cadence": "yearly"
+  },
+  {
+    "id": "mortgage20250801",
+    "name": "Mortgage",
+    "date": "2026-07-01",
+    "type": "oZb04jFq5VeVxZI2wCBnP",
+    "cadence": "monthly"
+  },
+  {
+    "id": "greenlight20250811",
+    "name": "Greenlight Internet",
+    "date": "2026-06-25",
+    "type": "oZb04jFq5VeVxZI2wCBnP",
+    "cadence": "monthly"
+  },
+  {
+    "id": "foxpest20250812",
+    "name": "Fox Pest Control",
+    "date": "2026-06-12",
+    "type": "oZb04jFq5VeVxZI2wCBnP",
+    "cadence": "monthly"
+  },
+  {
+    "id": "rge20250819",
+    "name": "RG&E (Gas & Electric)",
+    "date": "2026-07-17",
+    "type": "oZb04jFq5VeVxZI2wCBnP",
+    "cadence": "monthly"
+  },
+  {
+    "id": "discover20250820",
+    "name": "Discover Card",
+    "date": "2025-08-20",
+    "type": "oZb04jFq5VeVxZI2wCBnP",
+    "archived": true
+  },
+  {
+    "id": "carloan20250823",
+    "name": "Car Loan",
+    "date": "2026-06-07",
+    "type": "oZb04jFq5VeVxZI2wCBnP",
+    "cadence": "monthly"
+  },
+  {
+    "id": "carexpense20250823",
+    "name": "Loan - Car Maintenance",
+    "date": "2026-06-23",
+    "type": "oZb04jFq5VeVxZI2wCBnP",
+    "cadence": "monthly"
+  },
+  {
+    "id": "creditcard20250824",
+    "name": "Credit Card",
+    "date": "2026-06-24",
+    "type": "oZb04jFq5VeVxZI2wCBnP",
+    "cadence": "monthly"
+  },
+  {
+    "id": "kishu-birthday",
+    "name": "Kishu Kaur Marwaha",
+    "date": "2026-08-13",
+    "type": "K6JuT2LCCX1vaRaNGTJWf",
+    "cadence": "yearly"
+  },
+  {
+    "id": "ravideep-birthday",
+    "name": "Ravideep Marwaha",
+    "date": "2026-09-27",
+    "type": "K6JuT2LCCX1vaRaNGTJWf",
+    "cadence": "yearly"
+  },
+  {
+    "id": "butterscotch-birthday",
+    "name": "Buttercup Smarte",
+    "date": "2026-12-04",
+    "type": "K6JuT2LCCX1vaRaNGTJWf",
+    "cadence": "yearly"
+  },
+  {
+    "id": "susan-birthday",
+    "name": "Susan Smarte",
+    "date": "2026-12-18",
+    "type": "K6JuT2LCCX1vaRaNGTJWf",
+    "cadence": "yearly"
+  },
+  {
+    "id": "surjeet-birthday",
+    "name": "Surjeet Marwaha",
+    "date": "2027-01-06",
+    "type": "K6JuT2LCCX1vaRaNGTJWf",
+    "cadence": "yearly"
+  },
+  {
+    "id": "davinder-birthday",
+    "name": "Davinder Marwaha",
+    "date": "2027-03-19",
+    "type": "K6JuT2LCCX1vaRaNGTJWf",
+    "cadence": "yearly"
+  },
+  {
+    "id": "luka-birthday",
+    "name": "Luka Sebastian Thomason",
+    "date": "2027-04-09",
+    "type": "K6JuT2LCCX1vaRaNGTJWf",
+    "cadence": "yearly"
+  },
+  {
+    "id": "dmitri-birthday",
+    "name": "Dmitri James Thomason",
+    "date": "2027-04-10",
+    "type": "K6JuT2LCCX1vaRaNGTJWf",
+    "cadence": "yearly"
+  },
+  {
+    "id": "sophie-birthday",
+    "name": "Sophie Elise Thomason",
+    "date": "2027-04-14",
+    "type": "K6JuT2LCCX1vaRaNGTJWf",
+    "cadence": "yearly"
+  },
+  {
+    "id": "sasha-birthday",
+    "name": "Sasha Ariel Smarte",
+    "date": "2027-05-18",
+    "type": "K6JuT2LCCX1vaRaNGTJWf",
+    "cadence": "yearly"
+  },
+  {
+    "id": "samantha-birthday",
+    "name": "Samantha Smarte",
+    "date": "2027-05-19",
+    "type": "K6JuT2LCCX1vaRaNGTJWf",
+    "cadence": "yearly"
+  },
+  {
+    "id": "B4CispXokidivni9Us9b8",
+    "name": "Pay Day",
+    "date": "2026-06-12",
+    "type": "MNGCnjZnj83j8I9TT94cC",
+    "cadence": "biweekly"
+  },
+  {
+    "id": "RdgPGXIsjsDXLVnYzgU7V",
+    "name": "Dish Washer Repair",
+    "date": "2025-09-03",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": true
+  },
+  {
+    "id": "Vvpk4OJHOIObltV-M7xCf",
+    "name": "Nora & Paul Hang Out",
+    "date": "2025-07-27",
+    "type": "5RutBIqS0FYFk-6lTqgOF",
+    "archived": true
+  },
+  {
+    "id": "UtNZql53KbbTXkXhMDwgd",
+    "name": "Tashu Dr. Appt",
+    "date": "2025-07-30",
+    "type": "MNGCnjZnj83j8I9TT94cC",
+    "archived": true
+  },
+  {
+    "id": "5nBVOEDE3CsgOAqjHcSn9",
+    "name": "Molly Maids",
+    "date": "2026-06-06",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": false,
+    "cadence": null
+  },
+  {
+    "id": "T69KN9qfeWAxX5ETT36uP",
+    "name": "Leave for VA",
+    "date": "2025-08-07",
+    "type": "k7Oi9Nic3RRaEedd08mxk",
+    "archived": true
+  },
+  {
+    "id": "rgiV2SY-KVMdyqSD4Cp1n",
+    "name": "North Carolina",
+    "date": "2025-08-09",
+    "type": "8ahmu2NxpQS4WQ7281o1P",
+    "archived": true
+  },
+  {
+    "id": "F2hKFFgiSHYzGoSk2I7Rk",
+    "name": "Leave for MD",
+    "date": "2025-08-16",
+    "type": "k7Oi9Nic3RRaEedd08mxk",
+    "archived": true
+  },
+  {
+    "id": "ObXAXznQfiaJs_9sUBuAE",
+    "name": "Return to NY",
+    "date": "2025-08-17",
+    "type": "k7Oi9Nic3RRaEedd08mxk",
+    "archived": true
+  },
+  {
+    "id": "KuiQheFm34YmErdhtoZC7",
+    "name": "Pet Care: Vet",
+    "date": "2026-06-27",
+    "type": "H5OKHX41JsMEw-hpROD2u",
+    "archived": false,
+    "cadence": null
+  },
+  {
+    "id": "a1xEXqYfnq4c-G5tln_aA",
+    "name": "Tashu Work in Rockville",
+    "date": "2025-08-08",
+    "type": "MNGCnjZnj83j8I9TT94cC",
+    "archived": true
+  },
+  {
+    "id": "kGo7nbkLuRpCoypHufAkg",
+    "name": "A & C Spa Day",
+    "date": "2025-07-27",
+    "type": "LhHRr8iKfaOkrWcA0Qjck",
+    "archived": true
+  },
+  {
+    "id": "9UBHH2NWXP60CvaoyVMCm",
+    "name": "Girls Pint Out",
+    "date": "2026-06-03",
+    "type": "legacy_01ni1wct",
+    "archived": false,
+    "cadence": null
+  },
+  {
+    "id": "qHaEg9jOe3-i9V44xbskQ",
+    "name": "Start Packing",
+    "date": "2025-08-06",
+    "type": "k7Oi9Nic3RRaEedd08mxk",
+    "archived": true
+  },
+  {
+    "id": "gUXKhLQjfFtne4u7rpjhU",
+    "name": "Audi Car Maintenance",
+    "date": "2026-05-01",
+    "type": "legacy_00gog7cs",
+    "archived": true,
+    "cadence": null
+  },
+  {
+    "id": "yB7fSX19I2YkzDkuD-4ZZ",
+    "name": "Driving range (golf)",
+    "date": "2026-05-31",
+    "type": "5RutBIqS0FYFk-6lTqgOF",
+    "archived": false,
+    "cadence": null
+  },
+  {
+    "id": "XV4beefVvLujCCAUPyuoH",
+    "name": "Nora and Paul are getting married",
+    "date": "2026-10-03",
+    "type": "5RutBIqS0FYFk-6lTqgOF",
+    "archived": false
+  },
+  {
+    "id": "ndTr9ef1CedmF64av3kWY",
+    "name": "Lawn Maintenance",
+    "date": "2026-06-07",
+    "type": "legacy_018dycs4",
+    "archived": false,
+    "cadence": null
+  },
+  {
+    "id": "rBXxYoepXFb2ro9m554uM",
+    "name": "Fringe Fest for Kids",
+    "date": "2025-09-20",
+    "type": "5RutBIqS0FYFk-6lTqgOF",
+    "archived": true
+  },
+  {
+    "id": "VbqeRjGHnSQfyOanihz2p",
+    "name": "Change Trash Service",
+    "date": "2026-04-01",
+    "type": "GF1XTcGbWSEn-Fc4Sn9ab",
+    "archived": true
+  },
+  {
+    "id": "NbYQs9g6clkweO0uUnHoO",
+    "name": "Audi SQ5 Registration Renewal",
+    "date": "2027-11-19",
+    "type": "legacy_00gog7cs",
+    "archived": false,
+    "cadence": null
+  },
+  {
+    "id": "PkzTV0BIV1V3A62q0YaiB",
+    "name": "Audi SQ5 Inspection",
+    "date": "2027-01-31",
+    "type": "legacy_00gog7cs",
+    "archived": false,
+    "cadence": "yearly"
+  },
+  {
+    "id": "K6FuvpL5fHLZWhTHC69Sj",
+    "name": "National Cat Day Submissions",
+    "date": "2025-10-15",
+    "type": "8ahmu2NxpQS4WQ7281o1P",
+    "archived": true
+  },
+  {
+    "id": "eyNMYjf8Kf0CpMpbTzOPZ",
+    "name": "Christmas",
+    "date": "2026-12-25",
+    "type": "8ahmu2NxpQS4WQ7281o1P",
+    "archived": false,
+    "cadence": "yearly"
+  },
+  {
+    "id": "_NSOfRq9aGPef2qD6ru0V",
+    "name": "Halloween",
+    "date": "2026-10-31",
+    "type": "8ahmu2NxpQS4WQ7281o1P",
+    "archived": false,
+    "cadence": "yearly"
+  },
+  {
+    "id": "VZjmDpfD3mnynkCi7ZKG5",
+    "name": "OJB Milestone Phase 2 Completion",
+    "date": "2025-11-01",
+    "type": "3fSM2dZyt3twGR5QGL73x",
+    "archived": true
+  },
+  {
+    "id": "O-P7ykNKmg6ApQ4gzSwMC",
+    "name": "Monster Tree (Magnolia)",
+    "date": "2025-10-08",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": true
+  },
+  {
+    "id": "O21v_jsuzK7pMo5uzcS-6",
+    "name": "Aiden Swim Lessons",
+    "date": "2026-06-06",
+    "type": "legacy_01u218hy",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "z42gYd2NQJvl_RXF97A2s",
+    "name": "Grocery Shopping",
+    "date": "2025-10-25",
+    "type": "MNGCnjZnj83j8I9TT94cC",
+    "archived": true
+  },
+  {
+    "id": "WQYFsEvLSAtklnslNXYpw",
+    "name": "Target",
+    "date": "2025-10-25",
+    "type": "MNGCnjZnj83j8I9TT94cC",
+    "archived": true
+  },
+  {
+    "id": "_0EnXmeQe-GXF43KAajEO",
+    "name": "Costco",
+    "date": "2025-10-25",
+    "type": "MNGCnjZnj83j8I9TT94cC",
+    "archived": true
+  },
+  {
+    "id": "Emp5mhIgUve4hktMI7nv3",
+    "name": "Advanced Auto Parts",
+    "date": "2025-10-26",
+    "type": "MNGCnjZnj83j8I9TT94cC",
+    "archived": true
+  },
+  {
+    "id": "lFJrrBl8UDaDbxSKZOjSb",
+    "name": "Clean out Garage on left side to park Audi",
+    "date": "2025-11-08",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": true
+  },
+  {
+    "id": "xDPpYRDt7uTq7RNrfeIpO",
+    "name": "Once Upon a Child",
+    "date": "2025-10-26",
+    "type": "MNGCnjZnj83j8I9TT94cC",
+    "archived": true
+  },
+  {
+    "id": "usPF93Jh6aR3yHiXcxo4Y",
+    "name": "Walmart",
+    "date": "2025-10-26",
+    "type": "MNGCnjZnj83j8I9TT94cC",
+    "archived": true
+  },
+  {
+    "id": "1EsFkJQKpyGaJVB88tcsG",
+    "name": "Nikki Therapy",
+    "date": "2026-06-26",
+    "type": "legacy_01ni1wct",
+    "archived": false,
+    "cadence": null
+  },
+  {
+    "id": "lVdm8Zgp2JcR9bkLmwf7j",
+    "name": "Nikki Physical Therapy",
+    "date": "2025-11-26",
+    "type": "LhHRr8iKfaOkrWcA0Qjck",
+    "archived": true
+  },
+  {
+    "id": "nBjDRzhoYH1W3l51MSZ5u",
+    "name": "Aiden Storytime @ Library",
+    "date": "2025-12-11",
+    "type": "legacy_01u218hy",
+    "archived": true
+  },
+  {
+    "id": "PYKchP0cIBBs-6jzUsoFQ",
+    "name": "Election Day",
+    "date": "2025-11-04",
+    "type": "MNGCnjZnj83j8I9TT94cC",
+    "archived": true
+  },
+  {
+    "id": "FkK9B7xbp9VLMqG2U6LTF",
+    "name": "Trash: Trash Day",
+    "date": "2026-06-11",
+    "type": "GF1XTcGbWSEn-Fc4Sn9ab",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "ajmT3YIRhosX-Njf-ejA_",
+    "name": "Change out lights on Hightop",
+    "date": "2026-06-05",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "Ue7Xe2kcyJczsgR--P8zr",
+    "name": "Laundry: Big Blankets",
+    "date": "2026-06-08",
+    "type": "LgggwB-sv4EqjU5riEvTl",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "BBwzv5A-_29qD_CLKMsEk",
+    "name": "Trash: Collect and put in Garage",
+    "date": "2026-06-07",
+    "type": "GF1XTcGbWSEn-Fc4Sn9ab",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "22XxAUpP_qhvUL4o3y85t",
+    "name": "Trash: Collect and put in Garage",
+    "date": "2026-06-10",
+    "type": "GF1XTcGbWSEn-Fc4Sn9ab",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "UbidW40LnZeSMCHzj4EkK",
+    "name": "Pet Care: Clean Cat Box",
+    "date": "2026-06-07",
+    "type": "H5OKHX41JsMEw-hpROD2u",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "skc8N5v7loLWAlqm41-x_",
+    "name": "Pet Care: (Empty) Clean Cat Box",
+    "date": "2026-06-10",
+    "type": "H5OKHX41JsMEw-hpROD2u",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "liYVEg8kOX0xLljGd69cy",
+    "name": "Dust the entire house",
+    "date": "2026-06-09",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "SPjAMW8Xg3OIpkm6VsYHF",
+    "name": "Floors: Vacuum and Mop entire house",
+    "date": "2026-06-09",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "2rveUGBEgLg_FZxbvotDf",
+    "name": "Wipe down all counters in Kitchen",
+    "date": "2026-06-09",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "JFz_BTcj5NxWmc0ZhjXV-",
+    "name": "Washer Maintenance",
+    "date": "2026-06-17",
+    "type": "LgggwB-sv4EqjU5riEvTl",
+    "archived": false,
+    "cadence": "monthly"
+  },
+  {
+    "id": "zcA3Pb9pCHkdZK2CFAmcI",
+    "name": "Bathrooms: Replenish Toilet Paper",
+    "date": "2026-06-09",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "7DawAyjlB6rFtRLkhyhKT",
+    "name": "Laundry: Put away blankets",
+    "date": "2026-06-08",
+    "type": "LgggwB-sv4EqjU5riEvTl",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "-lp4EbNt3JYjF8ljX3Y9_",
+    "name": "Laundry: Wash Bath Towels",
+    "date": "2026-06-10",
+    "type": "LgggwB-sv4EqjU5riEvTl",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "ubHFPARq6pK5_-xJHdy0-",
+    "name": "Surfaces: Clean Windows and Mirrors",
+    "date": "2026-06-10",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "98veIMmFwuWHQ9a7o4Lnj",
+    "name": "Laundry: Put away Bath towels",
+    "date": "2026-06-10",
+    "type": "LgggwB-sv4EqjU5riEvTl",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "D_8OcYrSUo87-_myNXNMw",
+    "name": "Fill Coffee Grinder",
+    "date": "2026-06-10",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "yv426TqW5Xv5PB3n6YHB3",
+    "name": "Pet Care: Fill Cat Food",
+    "date": "2026-06-10",
+    "type": "H5OKHX41JsMEw-hpROD2u",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "XMnDX48BqL_Jl9md-AL8t",
+    "name": "Bed Linen: Change Sheets and Pillowcases",
+    "date": "2026-06-11",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "RRqOHstphqFItfCD5cueS",
+    "name": "Laundry: Wash Bed Sheets",
+    "date": "2026-06-11",
+    "type": "LgggwB-sv4EqjU5riEvTl",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "W0w0I_43p9llSpsC0g-gY",
+    "name": "Laundry: Put away sheets",
+    "date": "2026-06-11",
+    "type": "LgggwB-sv4EqjU5riEvTl",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "mv6a90e4AtOHE_moa5Gro",
+    "name": "Bathrooms: Toilets & Showers",
+    "date": "2026-06-04",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "NQgHW7MFalEDWoT6gFkj_",
+    "name": "Laundry: Wash Clothes",
+    "date": "2026-06-05",
+    "type": "LgggwB-sv4EqjU5riEvTl",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "xt28u6MH9AQ-gHM76sI07",
+    "name": "Laundry: Put away clothes",
+    "date": "2026-06-05",
+    "type": "LgggwB-sv4EqjU5riEvTl",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "hmX0Ft87JyQDi5y-zmJgF",
+    "name": "Grocery Shopping: Place order for Pickup",
+    "date": "2026-06-05",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "hu9nFlaytfRalk_HsDIIR",
+    "name": "Grocery Shopping: Pickup Groceries",
+    "date": "2026-06-06",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "sRZ93NsxKbggTrMncNs19",
+    "name": "Update Sections",
+    "date": "2025-11-04",
+    "type": "MNGCnjZnj83j8I9TT94cC",
+    "archived": true
+  },
+  {
+    "id": "dwJClJnkBVovhOLtBiEVk",
+    "name": "Thanksgiving",
+    "date": "2026-11-27",
+    "type": "8ahmu2NxpQS4WQ7281o1P",
+    "archived": false,
+    "cadence": "yearly"
+  },
+  {
+    "id": "uwczd-5N9y6H-UnulrZeM",
+    "name": "Black Friday",
+    "date": "2026-11-28",
+    "type": "8ahmu2NxpQS4WQ7281o1P",
+    "archived": false,
+    "cadence": "yearly"
+  },
+  {
+    "id": "UT64PHIFAG6hsg9GY_C3x",
+    "name": "Replace Air Filters (HEPA)",
+    "date": "2026-07-01",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": false,
+    "cadence": "6months"
+  },
+  {
+    "id": "v2UbAfN-6t_CEYj9QvTAY",
+    "name": "Replace Air Filters (Carbon)",
+    "date": "2026-07-01",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": false,
+    "cadence": "quarterly"
+  },
+  {
+    "id": "OZ_Nl9mbp_C5xhlSHpvOZ",
+    "name": "Audi Car Insurcance (Geico)",
+    "date": "2026-12-01",
+    "type": "legacy_00gog7cs",
+    "archived": false,
+    "cadence": "6months"
+  },
+  {
+    "id": "Awcq7aMN15OvZpOuJJG55",
+    "name": "Clean Coffee Grinder",
+    "date": "2026-06-06",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "NiXfX7FLsK2jIJItfIrFd",
+    "name": "Refresh Diffusers",
+    "date": "2026-06-05",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "Di-aH0tZ0ehbkVtXaz_Ze",
+    "name": "Trash: Recycle Day",
+    "date": "2026-06-18",
+    "type": "GF1XTcGbWSEn-Fc4Sn9ab",
+    "archived": false,
+    "cadence": "biweekly"
+  },
+  {
+    "id": "S9mXz2Yd2QP5ZRpoyi2uA",
+    "name": "Clean Oven and Stove top",
+    "date": "2026-06-08",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": false,
+    "cadence": "weekly"
+  },
+  {
+    "id": "H1_WMfcouPG7Jvb8H-Erp",
+    "name": "Furnace Maintenance",
+    "date": "2026-06-26",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": false,
+    "cadence": null
+  },
+  {
+    "id": "HWMpu0zIJ8w47YcRWZaj7",
+    "name": "Clean Mop",
+    "date": "2026-04-01",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": false,
+    "cadence": "quarterly"
+  },
+  {
+    "id": "enKUAgmXccOutI-QGJahb",
+    "name": "Clean Wash Tub in Basement",
+    "date": "2026-06-10",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "archived": false,
+    "cadence": "monthly"
+  },
+  {
+    "id": "0FCM4TMhEousYL4gYpCJo",
+    "name": "New Years Eve",
+    "date": "2026-12-31",
+    "type": "8ahmu2NxpQS4WQ7281o1P",
+    "archived": false,
+    "cadence": "yearly"
+  },
+  {
+    "id": "RNGZ2Dr-k0WgKfJZ9dRdd",
+    "name": "New Years Day",
+    "date": "2027-01-01",
+    "type": "8ahmu2NxpQS4WQ7281o1P",
+    "archived": false,
+    "cadence": "yearly"
+  },
+  {
+    "id": "pFlBk-V7VR88bSJ-x5p5Y",
+    "name": "Courtney Marwaha",
+    "date": "2026-12-14",
+    "type": "K6JuT2LCCX1vaRaNGTJWf",
+    "archived": false,
+    "cadence": "yearly"
+  },
+  {
+    "id": "EKB-DhBO9aGExZxiWESxS",
+    "name": "Aiden Haircut",
+    "date": "2026-04-01",
+    "type": "legacy_01u218hy",
+    "archived": true
+  },
+  {
+    "id": "avGLn5VmWCe8rah0w8uup",
+    "name": "Aiden Wellness Checkup",
+    "date": "2026-07-01",
+    "type": "legacy_01u218hy",
+    "archived": false,
+    "cadence": null
+  },
+  {
+    "id": "NsiWShsAYtHslia0_b65z",
+    "name": "Pickup Ravi from Airport",
+    "date": "2026-01-29",
+    "type": "MNGCnjZnj83j8I9TT94cC",
+    "archived": true
+  },
+  {
+    "id": "thwk9J9nviSgOmKAuUWmy",
+    "name": "Big meeting (Tashu) (12:15-2:00)",
+    "date": "2026-02-11",
+    "type": "PDpsrQFptUi3TwRJRiieb",
+    "archived": true
+  },
+  {
+    "id": "MOau0O9s_VLR81FIqqIuQ",
+    "name": "Greater Rochester Young Professionals (3:15 - 5:30)",
+    "date": "2026-02-11",
+    "type": "PDpsrQFptUi3TwRJRiieb",
+    "archived": true
+  },
+  {
+    "id": "pF_DYYjhD0PjI-KJe1ILw",
+    "name": "Valentines Day",
+    "date": "2027-02-14",
+    "type": "8ahmu2NxpQS4WQ7281o1P",
+    "archived": false,
+    "cadence": "yearly"
+  },
+  {
+    "id": "LNvUzsCVjW9ieAgLKf2MF",
+    "name": "Philadelphia Trip",
+    "date": "2026-05-07",
+    "type": "k7Oi9Nic3RRaEedd08mxk",
+    "cadence": null,
+    "archived": true
+  },
+  {
+    "id": "pDP2i5EDYzB8g0pELLNSR",
+    "name": "Audi SQ5 Oil Change",
+    "date": "2027-05-01",
+    "type": "legacy_00gog7cs",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "H49vkv6r6WJ501F6iDOh0",
+    "name": "Move to Webster",
+    "date": "2027-03-11",
+    "type": "c8ZbUCTcxjuk7M_mU6lUk",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "6fDiseDVdVgtTzvB9wFfo",
+    "name": "Aiden 1st Day of School",
+    "date": "2026-09-01",
+    "type": "legacy_01u218hy",
+    "cadence": null,
+    "archived": false
+  },
+  {
+    "id": "C7h9eexlqxGKm4eCjse9Z",
+    "name": "New Year's Day",
+    "date": "2027-01-01",
+    "type": "legacy_01740k1k",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "Ho8OY6exG18U_zPh0dIys",
+    "name": "Martin Luther King, Jr. Day",
+    "date": "2027-01-19",
+    "type": "legacy_00y5ujln",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "memorial-day-2026",
+    "name": "Memorial Day",
+    "date": "2027-05-25",
+    "type": "legacy_01740k1k",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "independence-day-observed-2026",
+    "name": "Independence Day",
+    "date": "2026-07-03",
+    "type": "legacy_01740k1k",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "labor-day-2026",
+    "name": "Labor Day",
+    "date": "2026-09-07",
+    "type": "legacy_01740k1k",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "thanksgiving-2026",
+    "name": "Thanksgiving",
+    "date": "2026-11-26",
+    "type": "legacy_01740k1k",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "day-after-thanksgiving-2026",
+    "name": "Day After Thanksgiving",
+    "date": "2026-11-27",
+    "type": "legacy_01740k1k",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "christmas-2026",
+    "name": "Christmas",
+    "date": "2026-12-25",
+    "type": "legacy_01740k1k",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "day-after-superbowl-2026",
+    "name": "Day after Superbowl",
+    "date": "2027-02-09",
+    "type": "legacy_00y5ujln",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "presidents-day-2026",
+    "name": "Presidents Day",
+    "date": "2027-02-16",
+    "type": "legacy_00y5ujln",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "day-before-memorial-day-2026",
+    "name": "Day before Memorial Day",
+    "date": "2027-05-22",
+    "type": "legacy_00y5ujln",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "juneteenth-2026",
+    "name": "Juneteenth",
+    "date": "2026-06-19",
+    "type": "legacy_00y5ujln",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "day-before-labor-day-2026",
+    "name": "Day before Labor Day",
+    "date": "2026-09-04",
+    "type": "legacy_00y5ujln",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "indigenous-columbus-day-2026",
+    "name": "Indigenous/Columbus Day",
+    "date": "2026-10-12",
+    "type": "legacy_00y5ujln",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "veterans-day-2026",
+    "name": "Veterans Day",
+    "date": "2026-11-11",
+    "type": "legacy_00y5ujln",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "day-before-thanksgiving-2026",
+    "name": "Day before Thanksgiving",
+    "date": "2026-11-25",
+    "type": "legacy_00y5ujln",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "monday-after-thanksgiving-2026",
+    "name": "Monday after Thanksgiving",
+    "date": "2026-11-30",
+    "type": "legacy_00y5ujln",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "christmas-eve-2026",
+    "name": "Christmas Eve",
+    "date": "2026-12-24",
+    "type": "legacy_00y5ujln",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "PCoOMSCW8c4P6WctuIapa",
+    "name": "Nikki Jujitsu",
+    "date": "2026-06-06",
+    "type": "legacy_01ni1wct",
+    "cadence": "weekly",
+    "archived": false
+  },
+  {
+    "id": "RXurx1VrAkBGAPb0mBfRl",
+    "name": "Audi New Brakes",
+    "date": "2026-05-29",
+    "type": "legacy_00gog7cs",
+    "cadence": null,
+    "archived": false
+  },
+  {
+    "id": "mgYNVj4FcY_jNnfUuFKa8",
+    "name": "Refrigerator Maintenance",
+    "date": "2027-05-27",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "5SMp83kI3MEoS1XgMB_Ca",
+    "name": "Credit Card 4776 Expiration",
+    "date": "2026-06-01",
+    "type": "MNGCnjZnj83j8I9TT94cC",
+    "cadence": null,
+    "archived": true
+  },
+  {
+    "id": "dyRQWk1P4tWdjsr8P8fCe",
+    "name": "Shave Head",
+    "date": "2026-06-05",
+    "type": "51aELSGr08Ze9XFCxsXNs",
+    "cadence": "weekly",
+    "archived": false
+  },
+  {
+    "id": "cHYVr4MX7P5_KQck35d13",
+    "name": "Trim Beard & Mustache",
+    "date": "2026-06-04",
+    "type": "51aELSGr08Ze9XFCxsXNs",
+    "cadence": "weekly",
+    "archived": false
+  },
+  {
+    "id": "KHoDB7N0O82ruyo05RJXA",
+    "name": "Clean under refrigerator",
+    "date": "2026-07-01",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "cadence": "quarterly",
+    "archived": false
+  },
+  {
+    "id": "uPhmwwcF06l3IrQtAFjJF",
+    "name": "Clean under stove",
+    "date": "2026-08-01",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "cadence": "quarterly",
+    "archived": false
+  },
+  {
+    "id": "T1GUGzjPEFsWoNcRNYnF5",
+    "name": "Bravecto",
+    "date": "2026-09-01",
+    "type": "H5OKHX41JsMEw-hpROD2u",
+    "cadence": "6months",
+    "archived": false
+  },
+  {
+    "id": "ce9wEN8YO3cuitueRMOuY",
+    "name": "Trim Magnolia tree",
+    "date": "2026-07-01",
+    "type": "legacy_018dycs4",
+    "cadence": "monthly",
+    "archived": false
+  },
+  {
+    "id": "SvDgTt3ER47iRtoddFygn",
+    "name": "Seed Front & Back Yard",
+    "date": "2026-07-01",
+    "type": "legacy_018dycs4",
+    "cadence": "monthly",
+    "archived": false
+  },
+  {
+    "id": "8Ps26Q6_us6bRtdR1U8cF",
+    "name": "Organize Kitchen Cabinets",
+    "date": "2026-09-01",
+    "type": "lDVgcdAzS18Xfxt-2FvKZ",
+    "cadence": "quarterly",
+    "archived": false
+  },
+  {
+    "id": "YkAEi60IiQcE5qd-bgwi6",
+    "name": "Print & Hang Pictures",
+    "date": "2026-08-01",
+    "type": "MNGCnjZnj83j8I9TT94cC",
+    "cadence": "quarterly",
+    "archived": false
+  },
+  {
+    "id": "lZubpkzPddC9kf76Gs2xF",
+    "name": "Tag Aiden Pictures - Archives",
+    "date": "2026-08-01",
+    "type": "legacy_01u218hy",
+    "cadence": "quarterly",
+    "archived": false
+  },
+  {
+    "id": "ohBcRVXNIFGA6aGsa0Hlj",
+    "name": "Pressure Wash - Back Patio",
+    "date": "2026-06-01",
+    "type": "legacy_018dycs4",
+    "cadence": "monthly",
+    "archived": false
+  },
+  {
+    "id": "4fggQTxHVLHWPC5IOu49N",
+    "name": "Pressure Wash - Front Patio",
+    "date": "2026-06-01",
+    "type": "legacy_018dycs4",
+    "cadence": "monthly",
+    "archived": false
+  },
+  {
+    "id": "nWCOinzS99DzZhtjE7MNx",
+    "name": "Mulch Flower Beds",
+    "date": "2026-04-01",
+    "type": "legacy_018dycs4",
+    "cadence": "yearly",
+    "archived": false
+  },
+  {
+    "id": "bKUTdhhY2odrLjJ8Ua4-i",
+    "name": "Consolidate Tools",
+    "date": "2026-06-01",
+    "type": "MNGCnjZnj83j8I9TT94cC",
+    "cadence": "quarterly",
+    "archived": false
+  }
+]

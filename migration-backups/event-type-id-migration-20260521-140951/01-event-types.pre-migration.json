@@ -1,0 +1,21 @@
+{
+  "types": [
+    "Anniversary",
+    "Appointment",
+    "Bill Due",
+    "Birthday",
+    "Exam",
+    "General",
+    "Holiday",
+    "Home Maintenance",
+    "Laundry",
+    "Meeting",
+    "Personal",
+    "Pet Care",
+    "Project Launch",
+    "Trash",
+    "Travel",
+    "Work Deadline",
+    "Other"
+  ]
+}

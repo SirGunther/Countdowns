@@ -1,0 +1,6 @@
+Rollback commands:
+1) node scripts/migrate-event-type-ids.js rollback --data-dir "C:\Users\dustin.thomason\OneDrive\Countdowns" --backup-dir "C:\Users\dustin.thomason\OneDrive\Countdowns\migration-backups\event-type-id-migration-20260521-140951"
+
+Manual restore files:
+- Copy "C:\Users\dustin.thomason\OneDrive\Countdowns\migration-backups\event-type-id-migration-20260521-140951\01-event-types.pre-migration.json" to "C:\Users\dustin.thomason\OneDrive\Countdowns\event-types.json"
+- Copy "C:\Users\dustin.thomason\OneDrive\Countdowns\migration-backups\event-type-id-migration-20260521-140951\02-events.pre-migration.json" to "C:\Users\dustin.thomason\OneDrive\Countdowns\events.json"

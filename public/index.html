@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Countdowns</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify/dist/purify.min.js"></script>
+    <script src="https://unpkg.com/turndown/dist/turndown.js"></script>
+    <script src="https://unpkg.com/turndown-plugin-gfm/dist/turndown-plugin-gfm.js"></script>
+  </head>
+  <body class="loading">
+    <main>
+      <header class="app-header">
+        <h1>Countdowns</h1>
+
+        <div class="header-controls">
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Search events...     (Ctrl + K)"
+            aria-label="Search events"
+          />
+          <button
+            id="add-event-btn"
+            type="button"
+            class="icon-button"
+            aria-label="New event"
+            title="New event"
+          >
+            <svg class="icon" width="21" height="21" viewBox="0 0 21 21" aria-hidden="true">
+              <line x1="10.5" y1="4" x2="10.5" y2="17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <line x1="4" y1="10.5" x2="17" y2="10.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <button
+            id="multi-select-btn"
+            type="button"
+            class="icon-button"
+            aria-label="Multi-select mode"
+            title="Multi-select mode"
+            aria-pressed="false"
+          >
+            <svg class="icon" width="21" height="21" viewBox="0 0 21 21" aria-hidden="true">
+              <rect x="3.5" y="3.5" width="5" height="5" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/>
+              <path d="M4.4 6.1l1.1 1.1 1.9-2.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="3.5" y="12.5" width="5" height="5" rx="1" fill="none" stroke="currentColor" stroke-width="1.7"/>
+              <path d="M11 6h6M11 15h6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+            </svg>
+          </button>
+          <button
+            id="settings-btn"
+            type="button"
+            class="icon-button"
+            aria-label="Settings"
+            title="Settings"
+          >
+            <svg class="icon" width="21" height="21" aria-hidden="true">
+              <use href="/icons.svg#icon-settings"></use>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <!-- New Event Modal ----------------------------------------------------->
+      <div id="new-event-modal" class="modal-overlay hidden">
+        <div class="modal">
+          <div class="modal-header">
+            <h3>New Event</h3>
+            <button id="modal-close" type="button" aria-label="Close">✖</button>
+          </div>
+          <form id="modal-event-form" class="modal-form">
+            <label>
+              Name
+              <input id="modal-name" placeholder="Event name" required />
+            </label>
+            <label>
+              Date
+              <input id="modal-date" type="date" required />
+            </label>
+            <label>
+              Cadence
+              <select id="modal-cadence">
+                <option value="">None</option>
+                <option value="weekly">Weekly</option>
+                <option value="biweekly">Bi-weekly</option>
+                <option value="monthly">Monthly</option>
+                <option value="quarterly">Quarterly</option>
+                <option value="6months">6 Months</option>
+                <option value="yearly">Yearly</option>
+              </select>
+            </label>
+            <label>
+              Type
+              <select id="modal-type"></select>
+            </label>
+            <div class="modal-actions">
+              <button type="submit" class="btn-primary">Save</button>
+              <button type="button" id="modal-cancel" class="btn-secondary">Cancel</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Settings Modal ------------------------------------------------------>
+      <div id="settings-modal" class="modal-overlay hidden" aria-hidden="true">
+        <div class="modal settings-modal">
+          <div class="modal-header">
+            <h3>Settings</h3>
+            <button id="settings-close" type="button" aria-label="Close">✖</button>
+          </div>
+
+          <div class="settings-layout">
+            <aside class="settings-nav" aria-label="Settings sections">
+              <button type="button" class="settings-nav-btn active">
+                Category management
+              </button>
+            </aside>
+
+            <section class="settings-panel">
+              <p class="settings-help-text">
+                Add, rename, and remove shared category options for future countdowns.
+                Changes here update category selection across the app.
+              </p>
+
+              <form id="settings-category-form" class="settings-add-form">
+                <label for="settings-category-input">New category</label>
+                <div class="settings-add-row">
+                  <input
+                    id="settings-category-input"
+                    type="text"
+                    maxlength="60"
+                    placeholder="Add a category"
+                    required
+                  />
+                  <button type="submit" class="settings-btn-primary">Add</button>
+                </div>
+              </form>
+
+              <p id="settings-category-error" class="settings-inline-error hidden" role="alert"></p>
+              <p id="settings-category-count" class="settings-category-count"></p>
+
+              <ul id="settings-category-list" class="settings-category-list"></ul>
+
+              <p class="settings-footnote">
+                <strong>Note:</strong> "Other" is fixed for now. Removing or renaming a category
+                updates future selection choices and does not rewrite existing countdown data.
+              </p>
+            </section>
+          </div>
+
+          <div class="modal-actions settings-actions">
+            <button id="settings-done" type="button" class="btn-primary">Done</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- View toggle buttons ------------------------------------------------------>
+      <div id="view-controls" class="view-controls">
+        <button id="show-categories-btn" class="view-toggle-btn">Board</button>
+        <button id="show-overdue-btn" class="view-toggle-btn">Overdue</button>
+        <button id="show-today-btn" class="view-toggle-btn">Today</button>
+        <button id="show-upcoming-btn" class="view-toggle-btn">Upcoming</button>
+        <button id="show-scheduled-btn" class="view-toggle-btn">Scheduled</button>
+        <button id="show-archived-btn" class="view-toggle-btn">Archived</button>
+
+        <span class="filter-divider"></span>
+        <div class="cadence-filter-group">
+          <button id="filter-all-btn" class="cadence-filter active" data-cadence-filter="all">All</button>
+          <button id="filter-recurring-btn" class="cadence-filter" data-cadence-filter="recurring">Recurring</button>
+          <button id="filter-onetime-btn" class="cadence-filter" data-cadence-filter="one-time">One-time</button>
+        </div>
+      </div>
+      <div id="toast-stack" class="toast-stack" role="status" aria-live="polite"></div>
+
+      <!-- Columns container --------------------------------------------------->
+      <div id="columns" class="columns"></div>
+      <div id="batch-action-bar" class="batch-action-bar hidden" role="region" aria-label="Batch actions">
+        <div class="batch-action-summary">
+          <span id="batch-selected-count">0 items</span>
+          <span id="batch-scope-label">Selected</span>
+        </div>
+        <div class="batch-action-actions">
+          <button id="batch-all-visible-btn" type="button" aria-pressed="false">Use all visible</button>
+          <button id="batch-reschedule-btn" type="button">Reschedule by cadence</button>
+          <button id="batch-retag-btn" type="button">Retag category</button>
+          <button id="batch-archive-btn" type="button">Archive</button>
+          <button id="batch-delete-btn" type="button" class="danger">Delete</button>
+          <button id="batch-clear-btn" type="button">Clear</button>
+        </div>
+      </div>
+
+      <div id="batch-action-modal" class="modal-overlay hidden" aria-hidden="true">
+        <div class="modal batch-modal">
+          <div class="modal-header">
+            <h3 id="batch-modal-title"></h3>
+            <button id="batch-modal-close" type="button" aria-label="Close">✖</button>
+          </div>
+          <form id="batch-modal-form" class="modal-form">
+            <div id="batch-modal-body"></div>
+            <div class="modal-actions">
+              <button id="batch-modal-submit" type="submit" class="btn-primary">Apply</button>
+              <button id="batch-modal-cancel" type="button" class="btn-secondary">Cancel</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Context / Notes pane ------------------------------------------------->
+      <div id="note-pane" class="note-pane">
+        <div class="pane-edge-handle" id="pane-edge-handle"></div>
+        <div class="note-header">
+          <h3 id="note-pane-title"></h3>
+          <div class="pane-controls">
+            <button id="pane-menu-btn">⋯</button>
+            <button id="note-close">✖</button>
+            <!-- tiny dropdown -->
+            <div id="pane-menu" class="pane-menu hidden">
+              <button id="pane-archive">Archive</button>
+              <button id="pane-delete" class="danger">Delete</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="pane-body">
+          <!-- Left: Event details -->
+          <div class="pane-details" id="pane-details">
+            <form id="pane-event-form" class="pane-event-form">
+              <label>
+                Name
+                <input id="pane-name" required />
+              </label>
+              <label>
+                Date
+                <input id="pane-date" type="date" required />
+              </label>
+              <div id="pane-date-actions" class="date-actions">
+                <button type="button" data-shift="today">Today</button>
+                <button type="button" data-shift="week">+1 Week</button>
+                <button type="button" data-shift="2week">+2 Weeks</button>
+                <button type="button" data-shift="month">+1 Month</button>
+                <button type="button" data-shift="quarter">+3 Months</button>
+                <button type="button" data-shift="year">+1 Year</button>
+              </div>
+              <label>
+                Cadence
+                <select id="pane-cadence">
+                  <option value="">None</option>
+                  <option value="weekly">Weekly</option>
+                  <option value="biweekly">Bi-weekly</option>
+                  <option value="monthly">Monthly</option>
+                  <option value="quarterly">Quarterly</option>
+                  <option value="6months">6 Months</option>
+                  <option value="yearly">Yearly</option>
+                </select>
+              </label>
+              <label>
+                Type
+                <select id="pane-type"></select>
+              </label>
+              <button type="submit" id="pane-save">Save</button>
+            </form>
+          </div>
+
+          <!-- Resize handle -->
+          <div class="pane-resize-handle" id="pane-resize-handle"></div>
+
+          <!-- Right: Notes -->
+          <div class="pane-notes" id="pane-notes">
+            <div id="note-list" class="note-list"></div>
+            <form id="note-form" class="note-form">
+              <div class="md-editor md-editor-collapsed" id="note-md-editor">
+                <div class="md-tab-bar hidden">
+                  <button type="button" class="md-tab" data-md-mode="visual">Visual</button>
+                  <button type="button" class="md-tab active" data-md-mode="markdown">Markdown</button>
+                  <button type="button" class="md-tab" data-md-mode="preview">Preview</button>
+                </div>
+                <div class="md-toolbar hidden" id="note-md-toolbar"></div>
+                <div id="note-visual-editor" class="md-visual-editor md-body hidden" contenteditable="true"></div>
+                <textarea
+                  id="note-text"
+                  placeholder="Add a note... (Markdown supported)"
+                  required
+                ></textarea>
+                <div id="note-md-preview" class="md-preview md-body hidden"></div>
+              </div>
+              <button type="submit">Add</button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <!-- ---------------------------------------------------------------------->
+    </main>
+
+    <script src="helpers.js" defer></script>
+    <script src="markdown.js" defer></script>
+    <script src="actions.js" defer></script>
+    <script src="dom.js" defer></script>
+    <script src="archive.js" defer></script>
+    <script src="app.js" defer></script>
+  </body>
+</html>
