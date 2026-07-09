@@ -1,7 +1,14 @@
 node_modules/
 
-# Local data files
-event-notes.json
-event-types.json
-events*.json
-migration-backups/**/*.json
+# Local runtime data files
+/data/**/*.json
+/data/onedrive-conflicts/
+
+# Legacy root data files and OneDrive conflict artifacts
+/events*.json
+/event-notes*.json
+/event-types*.json
+
+# Migration backups can contain local data snapshots
+/migration-backups/**/*.json
+/data/migration-backups/**/*.json

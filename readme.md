@@ -7,7 +7,7 @@ A modern, minimalist countdown web app built with Node.js, Express, and vanilla 
 - **Minimalist, dark-mode UI** (colors inspired by ChatGPT)
 - **Create, read, update, delete** (CRUD) event dates
 - Events grouped by type: Birthdays, General, Home Maintenance (easy to extend)
-- All data stored locally in `events.json`
+- Runtime data stored locally under `data/`
 - Events displayed from soonest to latest
 
 ## Setup
@@ -32,15 +32,37 @@ npm install
 npm start
 ```
 
+The app reads and writes local data files under `data/` by default:
+
+- `data/events.json`
+- `data/event-notes.json`
+- `data/event-types.json`
+
+Set `DATA_DIR` to use a different data directory for tests or custom runs.
+
 ### Run tests
 
 ```bash
 npm test
 ```
 
+### Clean up OneDrive conflict JSON files
+
+Dry-run cleanup for machine-specific OneDrive conflict files such as `events-PDLP-D362HS3.json`:
+
+```bash
+npm run data:cleanup-conflicts
+```
+
+Move detected conflicts into `data/onedrive-conflicts/<timestamp>/`:
+
+```bash
+npm run data:cleanup-conflicts -- --apply
+```
+
 ## Event Type ID migration
 
-This app now supports stable event-type IDs so renaming a type does not break existing event links.
+This app supports stable event-type IDs so renaming a type does not break existing event links.
 
 ### Migrate data
 
@@ -54,9 +76,9 @@ Optional safe fallback for unmatched event types:
 node scripts/migrate-event-type-ids.js migrate --fallback-other
 ```
 
-The migration creates paired backups before any write under:
+The migration creates paired backups before any write under the active data directory:
 
-`migration-backups/event-type-id-migration-<runId>/`
+`data/migration-backups/event-type-id-migration-<runId>/`
 
 - `01-event-types.pre-migration.json`
 - `02-events.pre-migration.json`

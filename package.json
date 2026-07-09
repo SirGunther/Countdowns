@@ -8,7 +8,8 @@
     "start": "node server/index.js",
     "test": "node --test --test-concurrency=1 tests/*.test.js",
     "migrate:type-ids": "node scripts/migrate-event-type-ids.js migrate",
-    "rollback:type-ids": "node scripts/migrate-event-type-ids.js rollback"
+    "rollback:type-ids": "node scripts/migrate-event-type-ids.js rollback",
+    "data:cleanup-conflicts": "node scripts/cleanup-onedrive-conflicts.js"
   },
   "keywords": [],
   "author": "",

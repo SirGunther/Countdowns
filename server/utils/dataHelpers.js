@@ -1,38 +1,45 @@
-// /server/utils/helpers.js
 import fs from "fs/promises";
 import path from "path";
-import { fileURLToPath } from "url";
+import { DATA_FILES, getDataDir, getDataFilePath } from "./dataPaths.js";
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
+const emptyEvents = () => [];
+const emptyNotes = () => [];
+const emptyEventTypes = () => ({ types: [] });
 
-// Allow override via env var for isolated testing
-const basePath = process.env.DATA_DIR || path.join(__dirname, "..", "..");
+async function readJsonFile(filePath, fallbackFactory) {
+  try {
+    return JSON.parse(await fs.readFile(filePath, "utf8"));
+  } catch (error) {
+    if (error.code === "ENOENT") {
+      return fallbackFactory();
+    }
+    throw error;
+  }
+}
 
-const eventsPath = path.join(basePath, "events.json");
-const notesPath = path.join(basePath, "event-notes.json");
-const eventTypesPath = path.join(basePath, "event-types.json");
+async function writeJsonFile(filePath, data) {
+  await fs.mkdir(path.dirname(filePath), { recursive: true });
+  await fs.writeFile(filePath, JSON.stringify(data, null, 2));
+}
 
 // EVENTS
 export const readData = async () =>
-  JSON.parse(await fs.readFile(eventsPath, "utf8"));
+  readJsonFile(getDataFilePath(DATA_FILES.events), emptyEvents);
 
 export const writeData = async (data) =>
-  fs.writeFile(eventsPath, JSON.stringify(data, null, 2));
+  writeJsonFile(getDataFilePath(DATA_FILES.events), data);
 
 export const readNotes = async () =>
-  JSON.parse(await fs.readFile(notesPath, "utf8").catch(() => "[]"));
+  readJsonFile(getDataFilePath(DATA_FILES.notes), emptyNotes);
 
 export const writeNotes = async (data) =>
-  fs.writeFile(notesPath, JSON.stringify(data, null, 2));
+  writeJsonFile(getDataFilePath(DATA_FILES.notes), data);
 
 // EVENT TYPES
 export const readEventTypes = async () =>
-  JSON.parse(
-    await fs
-      .readFile(eventTypesPath, "utf8")
-      .catch(() => JSON.stringify({ types: [] }))
-  );
+  readJsonFile(getDataFilePath(DATA_FILES.eventTypes), emptyEventTypes);
 
 export const writeEventTypes = async (data) =>
-  fs.writeFile(eventTypesPath, JSON.stringify(data, null, 2));
+  writeJsonFile(getDataFilePath(DATA_FILES.eventTypes), data);
+
+export { getDataDir, getDataFilePath };

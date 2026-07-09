@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 import path from "path";
+import { getDataDir } from "../server/utils/dataPaths.js";
 import {
   restoreTypeIdBackup,
   runTypeIdMigration,
@@ -24,7 +25,7 @@ function printUsage() {
 const args = process.argv.slice(2);
 const command = args[0] || "migrate";
 const dataDirArg = getArgValue(args, "--data-dir");
-const dataDir = path.resolve(dataDirArg || process.env.DATA_DIR || process.cwd());
+const dataDir = path.resolve(dataDirArg || getDataDir());
 
 try {
   if (command === "migrate") {
