@@ -1,1 +1,7 @@
 node_modules/
+
+# Local data files
+event-notes.json
+event-types.json
+events*.json
+migration-backups/**/*.json
