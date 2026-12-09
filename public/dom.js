@@ -91,8 +91,20 @@ function applyPrototypeEventState(events) {
   return events;
 }
 
+// ?types=A,B in the address shows only events of those types (by name or id).
+const URL_TYPES = (new URLSearchParams(location.search).get("types") || "")
+  .split(",")
+  .map((type) => type.trim())
+  .filter(Boolean);
+
 async function getEventsForDisplay() {
-  return applyPrototypeEventState(await getEvents());
+  const events = applyPrototypeEventState(await getEvents());
+  if (!URL_TYPES.length) return events;
+  return events.filter(
+    (e) =>
+      URL_TYPES.includes(e.type) ||
+      URL_TYPES.includes(e.typeName || getTypeNameById(e.type)),
+  );
 }
 
 /* --- Cadence (recurring) filter --- */

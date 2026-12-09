@@ -1921,7 +1921,9 @@ const initApp = async () => {
   await loadEventTypes();
   populateTypeOptions();
 
-  const storedView = sessionStorage.getItem(SESSION_VIEW_KEY);
+  // ?view= in the address (e.g. a WorkLists note showing this page) wins over the last view.
+  const urlView = new URLSearchParams(location.search).get("view");
+  const storedView = urlView || sessionStorage.getItem(SESSION_VIEW_KEY);
   if (storedView) currentView = storedView;
 
   let storedEvent = null;
