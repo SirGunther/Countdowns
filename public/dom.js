@@ -91,6 +91,27 @@ function applyPrototypeEventState(events) {
   return events;
 }
 
+// ?embed=1 (a WorkLists note showing this page): only the columns, read-only. style.css hides
+// everything else under body.embed; these listeners run first and stop every click, key and
+// menu from reaching the page's own handlers. Scrolling is not stopped.
+const EMBED = new URLSearchParams(location.search).get("embed") === "1";
+if (EMBED) {
+  document.body.classList.add("embed");
+  ["click", "dblclick", "mousedown", "pointerdown", "contextmenu", "dragstart", "keydown", "keyup", "submit"].forEach(
+    (type) =>
+      window.addEventListener(
+        type,
+        (e) => {
+          e.stopImmediatePropagation();
+          if (["click", "dblclick", "contextmenu", "dragstart", "submit"].includes(type)) {
+            e.preventDefault();
+          }
+        },
+        true,
+      ),
+  );
+}
+
 // ?types=A,B in the address shows only events of those types (by name or id).
 const URL_TYPES = (new URLSearchParams(location.search).get("types") || "")
   .split(",")

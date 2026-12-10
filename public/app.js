@@ -1951,7 +1951,7 @@ const initApp = async () => {
   clearBatchResultBanner();
   syncBatchModeUI();
 
-  if (storedEvent && currentEventId) {
+  if (!EMBED && storedEvent && currentEventId) {
     const card = columns.querySelector(
       `.card[data-event-id="${storedEvent.id}"]`,
     );

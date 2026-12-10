@@ -2002,3 +2002,25 @@ body.search-active .filter-divider {
   max-width: 100%;
   border-radius: var(--radius);
 }
+
+/* ?embed=1 (dom.js): only the columns and their headers, read-only. */
+body.embed {
+  padding: 0.5rem;
+}
+body.embed .app-header,
+body.embed .view-controls,
+body.embed .toast-stack,
+body.embed .batch-action-bar,
+body.embed .modal-overlay,
+body.embed .note-pane,
+body.embed .batch-check {
+  display: none;
+}
+body.embed .columns {
+  margin: 0;
+  padding: 0;
+}
+body.embed .card {
+  pointer-events: none;
+  cursor: default;
+}
