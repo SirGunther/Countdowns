@@ -50,19 +50,61 @@ describe("?embed=1", () => {
   });
 
   it("hides everything but the columns, and cards take no pointer", () => {
-    const css = readFileSync(new URL("../public/style.css", import.meta.url), "utf8");
-    const block = css.slice(css.indexOf("/* ?embed=1"));
-    for (const selector of [
-      ".app-header",
-      ".view-controls",
-      ".toast-stack",
-      ".batch-action-bar",
-      ".modal-overlay",
-      ".note-pane",
-      ".batch-check",
-    ]) {
-      assert.ok(block.includes(`body.embed ${selector}`), selector);
+    assert.ok(embedBlock.includes("body.embed .view-controls"), ".view-controls");
+    for (const selector of READ_ONLY_HIDDEN) {
+      assert.ok(embedBlock.includes(`body.embed:not(.embed-edit) ${selector}`), selector);
     }
-    assert.match(block, /body\.embed \.card \{[^}]*pointer-events: none/);
+    assert.match(embedBlock, /body\.embed:not\(\.embed-edit\) \.card \{[^}]*pointer-events: none/);
+  });
+});
+
+const css = readFileSync(new URL("../public/style.css", import.meta.url), "utf8");
+const embedBlock = css.slice(css.indexOf("/* ?embed=1"));
+// What read-only embed hides and edit mode shows again.
+const READ_ONLY_HIDDEN = [
+  ".app-header",
+  ".toast-stack",
+  ".batch-action-bar",
+  ".modal-overlay",
+  ".note-pane",
+  ".batch-check",
+];
+
+describe("?embed=1&edit=1", () => {
+  it("marks the page embed and embed-edit", () => {
+    const { classList } = pageAt("?embed=1&edit=1").window.document.body;
+    assert.equal(classList.contains("embed"), true);
+    assert.equal(classList.contains("embed-edit"), true);
+    assert.equal(pageAt("?embed=1").window.document.body.classList.contains("embed-edit"), false);
+  });
+
+  it("lets clicks, menus, drags and keys reach the page", () => {
+    const { window, reached, fire } = pageAt("?embed=1&edit=1");
+    assert.equal(fire("click", window.MouseEvent), true);
+    assert.equal(fire("contextmenu", window.MouseEvent), true);
+    assert.equal(fire("dragstart"), true);
+    fire("keydown", window.KeyboardEvent);
+    assert.deepEqual(reached, ["click", "contextmenu", "dragstart", "keydown"]);
+  });
+
+  it("keeps the pane, dialogs, toasts and batch UI, and cards take the pointer", () => {
+    // Hidden only under body.embed:not(.embed-edit), never under plain body.embed.
+    for (const selector of READ_ONLY_HIDDEN) {
+      assert.ok(!new RegExp(`body\\.embed \\${selector}\\s*[,{]`).test(embedBlock), selector);
+    }
+    assert.doesNotMatch(embedBlock, /body\.embed \.card \{/);
+  });
+
+  it("still hides the view controls", () => {
+    assert.match(embedBlock, /body\.embed \.view-controls[^{]*\{[^}]*display: none/);
+  });
+
+  it("does nothing special without embed=1", () => {
+    const { window, reached, fire } = pageAt("?edit=1");
+    const { classList } = window.document.body;
+    assert.equal(classList.contains("embed"), false);
+    assert.equal(classList.contains("embed-edit"), false);
+    fire("click", window.MouseEvent);
+    assert.deepEqual(reached, ["click"]);
   });
 });

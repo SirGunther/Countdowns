@@ -2003,24 +2003,36 @@ body.search-active .filter-divider {
   border-radius: var(--radius);
 }
 
-/* ?embed=1 (dom.js): only the columns and their headers, read-only. */
+/* ?embed=1 (dom.js): only the columns and their headers, read-only.
+   ?embed=1&edit=1 adds body.embed-edit: no view controls (the embedding note picks the view)
+   and of the header only the New event and Multi-select buttons, the one way into each; the
+   pane, dialogs, toasts and batch mode stay as in the app. */
 body.embed {
   padding: 0.5rem;
 }
-body.embed .app-header,
 body.embed .view-controls,
-body.embed .toast-stack,
-body.embed .batch-action-bar,
-body.embed .modal-overlay,
-body.embed .note-pane,
-body.embed .batch-check {
+body.embed-edit .app-header h1,
+body.embed-edit #search-input,
+body.embed-edit #settings-btn {
+  display: none;
+}
+body.embed-edit .app-header {
+  justify-content: flex-end;
+  margin-bottom: 0.3rem;
+}
+body.embed:not(.embed-edit) .app-header,
+body.embed:not(.embed-edit) .toast-stack,
+body.embed:not(.embed-edit) .batch-action-bar,
+body.embed:not(.embed-edit) .modal-overlay,
+body.embed:not(.embed-edit) .note-pane,
+body.embed:not(.embed-edit) .batch-check {
   display: none;
 }
 body.embed .columns {
   margin: 0;
   padding: 0;
 }
-body.embed .card {
+body.embed:not(.embed-edit) .card {
   pointer-events: none;
   cursor: default;
 }

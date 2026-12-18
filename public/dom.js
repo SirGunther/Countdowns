@@ -94,9 +94,13 @@ function applyPrototypeEventState(events) {
 // ?embed=1 (a WorkLists note showing this page): only the columns, read-only. style.css hides
 // everything else under body.embed; these listeners run first and stop every click, key and
 // menu from reaching the page's own handlers. Scrolling is not stopped.
+// ?embed=1&edit=1: still no header or view controls, but everything else works as in the app
+// (side pane, dialogs, toasts, batch mode); body.embed-edit lets style.css show those again.
 const EMBED = new URLSearchParams(location.search).get("embed") === "1";
-if (EMBED) {
-  document.body.classList.add("embed");
+const EMBED_EDIT = EMBED && new URLSearchParams(location.search).get("edit") === "1";
+if (EMBED) document.body.classList.add("embed");
+if (EMBED_EDIT) document.body.classList.add("embed-edit");
+if (EMBED && !EMBED_EDIT) {
   ["click", "dblclick", "mousedown", "pointerdown", "contextmenu", "dragstart", "keydown", "keyup", "submit"].forEach(
     (type) =>
       window.addEventListener(
